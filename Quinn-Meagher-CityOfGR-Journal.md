@@ -1,4 +1,25 @@
 ### 8/30/19 (0.25 hours)
 Started my development journal.
 
-# Total: .25 hours
+### 8/30/19 (1.5 hours)
+Meeting with team to create new project and establish environments.
+
+### 9/4/19 (1.5 hours)
+Meeting at City Hall with Client.
+
+### 9/10/19 (1 hour)
+Added basic layout, header, and footer.
+Added additional packages for Nebular Components.
+
+### 9/11/19 (2 hours)
+Added Leaflet map for Grand Rapids.
+Added card-style widgets for section displays.
+
+### 9/16/19 (.5 hours)
+Worked with CSS to make the page more palatable.
+
+### 9/19/19 (2 hours)
+Remade the project using different new project settings.
+Everything was ported over but the styling was reconfigured for SCSS.
+
+# Total: 8.75 hours
