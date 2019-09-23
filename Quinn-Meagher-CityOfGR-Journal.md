@@ -22,4 +22,8 @@ Worked with CSS to make the page more palatable.
 Remade the project using different new project settings.
 Everything was ported over but the styling was reconfigured for SCSS.
 
-# Total: 8.75 hours
+### 9/23/19 (2 hours)
+Researched documentation on vendor parking APIs.
+Used postman to test endpoint authorization structure.
+
+# Total: 10.75 hours
