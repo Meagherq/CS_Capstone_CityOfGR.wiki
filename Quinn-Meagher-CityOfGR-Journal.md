@@ -18,6 +18,12 @@ Added card-style widgets for section displays.
 ### 9/16/19 (.5 hours)
 Worked with CSS to make the page more palatable.
 
+9/16/19(2.0 hrs)
+ Working on power point for feasibility
+
+9/17/19(2.0 hrs)
+ Feasibility paper
+
 ### 9/19/19 (2 hours)
 Remade the project using different new project settings.
 Everything was ported over but the styling was reconfigured for SCSS.
