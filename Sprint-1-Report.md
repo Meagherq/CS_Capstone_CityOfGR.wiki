@@ -1,21 +1,21 @@
-Sprint Report 1
+### Sprint Report 1
 Gabriel Fountain | Atone Joryman | Quinn Meagher
 
 ### Intended Progress
 Create a repository for the angular SPA and the C# .NET Core API
 Centralize data from various vendor API’s
 
-Progress Reflection
+### Progress Reflection
 Our team was able to accomplish all the work delegated for this sprint. We should have done more work in Sprint Zero to get our Zenhub on track. We had a busy set of schedules which caused our team to delay any updates to project management until later in the Sprint. In the future we would like to have more definition going into a sprint.
 
-Problems Encountered
+### Problems Encountered
 We found the returned data was larger than anticipated which made it difficult to map into  something feasible. There has been a lot of changes to effort estimation due to new knowledge being introduced. Additionally when we dug into the documentation we found that we were unable to successfully log into VEOCI. We plan to ask our client about this at our regular Monday meeting. We also plan to ask about an endpoint that was not functioning as intended for the city’s Socrata Open Data portal. For visualization we would like to use a within_circle function but were unable to successfully call the corresponding endpoint. 
 
-Projected Progress
+### Projected Progress
 Our team still needs to break down the rest of our epics into smaller stories. Sprint 2 planning will occur tomorrow which will be the start of the Map Visualization epic. We expect this to be challenging but critical to the success of our application. 
 
-Update of burn down chart
+### Update of burn down chart
 ![burndown](https://i.imgur.com/vvnQS6j.png)        
 
-Conclusion
- Overall it was a pretty productive sprint our team caught ourselves back up and are ready to hit the next sprint hard
+### Conclusion
+Overall it was a pretty productive sprint our team caught ourselves back up and are ready to hit the next sprint hard
