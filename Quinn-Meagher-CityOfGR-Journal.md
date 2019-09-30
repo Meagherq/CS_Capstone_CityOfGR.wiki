@@ -18,10 +18,10 @@ Added card-style widgets for section displays.
 ### 9/16/19 (.5 hours)
 Worked with CSS to make the page more palatable.
 
-9/16/19(2.0 hrs)
+9/16/19 (2 hrs)
  Working on power point for feasibility
 
-9/17/19(2.0 hrs)
+9/17/19 (2 hrs)
  Feasibility paper
 
 ### 9/19/19 (2 hours)
@@ -32,4 +32,7 @@ Everything was ported over but the styling was reconfigured for SCSS.
 Researched documentation on vendor parking APIs.
 Used postman to test endpoint authorization structure.
 
-# Total: 10.75 hours
+### 9/30/19 (5 hours)
+Defined common data models and finished Sprint 2.
+
+# Total: 19.75 hours
