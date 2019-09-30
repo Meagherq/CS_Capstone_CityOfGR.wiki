@@ -1,7 +1,7 @@
 Sprint Report 1
 Gabriel Fountain | Atone Joryman | Quinn Meagher
 
-Intended Progress
+### Intended Progress
 Create a repository for the angular SPA and the C# .NET Core API
 Centralize data from various vendor API’s
 
