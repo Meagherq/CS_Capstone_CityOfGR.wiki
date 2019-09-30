@@ -9,7 +9,7 @@ Meeting at City Hall with Client.
 
 ### 9/17/19(2.0 hrs) Feasibility paper
 
-### 9/30/2019 (4.0 hours)
+### 9/29/2019 (4.0 hours)
 Finishing Sprint 1 report
 
 # Total: 9.25 hours
