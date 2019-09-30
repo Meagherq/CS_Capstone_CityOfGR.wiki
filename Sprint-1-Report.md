@@ -15,7 +15,7 @@ Projected Progress
 Our team still needs to break down the rest of our epics into smaller stories. Sprint 2 planning will occur tomorrow which will be the start of the Map Visualization epic. We expect this to be challenging but critical to the success of our application. 
 
 Update of burn down chart
-![](https://imgur.com/vvnQS6j)        
+![burndown](https://i.imgur.com/vvnQS6j.png)        
 
 Conclusion
  Overall it was a pretty productive sprint our team caught ourselves back up and are ready to hit the next sprint hard
