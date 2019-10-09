@@ -35,4 +35,14 @@ Used postman to test endpoint authorization structure.
 ### 9/30/19 (5 hours)
 Defined common data models and finished Sprint 2.
 
-# Total: 19.75 hours
+### 10/05/19 (1 hours)
+Refines data model and included additional data for space availability.
+Studied Socrata data on individual coordinates for Grand Rapids parking spaces.
+
+### 10/09/19 (4 hours)
+Completed backlog grooming for Sprint 2. 
+Added definition to some stories that were already in progress.
+Added new stories for Sprint 2.
+Created test endpoint for Passport, VEOCI, Flowbird, and Socrata.
+
+# Total: 24.75 hours
