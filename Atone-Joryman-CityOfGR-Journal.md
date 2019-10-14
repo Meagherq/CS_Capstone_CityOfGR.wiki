@@ -14,6 +14,6 @@ Finishing Sprint 1 report
 
 ### 10/14/2019 (3.0 hours)
 Finishing Sprint 2 report
-# Total: 9.25 hours
+# Total: 12.25 hours
 
 
