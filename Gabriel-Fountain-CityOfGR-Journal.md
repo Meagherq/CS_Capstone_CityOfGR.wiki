@@ -28,4 +28,4 @@ Trying to get information from the flowbird api
 10/14/19 (2 hours)
 Adding parking spots to the map
 
-/# Total: 8.25 hours
+/# Total: 21 hours
