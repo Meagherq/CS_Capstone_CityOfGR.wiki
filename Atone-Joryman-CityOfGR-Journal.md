@@ -12,6 +12,8 @@ Meeting at City Hall with Client.
 ### 9/29/2019 (4.0 hours)
 Finishing Sprint 1 report
 
+### 10/14/2019 (3.0 hours)
+Finishing Sprint 2 report
 # Total: 9.25 hours
 
 
