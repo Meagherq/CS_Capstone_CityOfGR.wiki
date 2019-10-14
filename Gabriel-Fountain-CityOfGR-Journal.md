@@ -16,4 +16,16 @@ Feasibility paper
 9/25/19(1.0 hrs)
 Learning how leaflet works
 
+10/09/19 (4 hours)
+Completed backlog grooming for Sprint 2. Added definition to some stories that were already in progress. Added new stories for Sprint 2. 
+
+10/09/19 (1 Hour)
+Meeting at City Hall to better understand the data model.
+
+10/12/19(4 hours)
+Trying to get information from the flowbird api
+
+10/14/19 (2 hours)
+Adding parking spots to the map
+
 /# Total: 8.25 hours
