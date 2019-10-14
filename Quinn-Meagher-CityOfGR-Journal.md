@@ -45,4 +45,9 @@ Added definition to some stories that were already in progress.
 Added new stories for Sprint 2.
 Created test endpoint for Passport, VEOCI, Flowbird, and Socrata.
 
-# Total: 24.75 hours
+### 10/09/19 (1 Hour)
+Meeting at City Hall to better understand the data model.
+
+### 10/14/19 (2 hours)
+Integrated OpenStreetMap to allow searching on our map.
+# Total: 27.75 hours
