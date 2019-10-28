@@ -28,4 +28,18 @@ Trying to get information from the flowbird api
 10/14/19 (2 hours)
 Adding parking spots to the map
 
+10/19/19 (2 hours)
+Researching Xamarin forms
+
+10/23/19 (2 hours)
+Mapping up how we are going to create an object from the api and use loops to display the spots
+
+10/24/19 (2 hours)
+Researching Xamarin forms Cont...
+
+10/27/19 (3 hours)
+Creating new project for Xamarin forms project and messing around with how to wrap a current web app.
+
+
+
 /# Total: 21 hours
