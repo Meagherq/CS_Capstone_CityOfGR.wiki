@@ -42,4 +42,4 @@ Creating new project for Xamarin forms project and messing around with how to wr
 
 
 
-/# Total: 21 hours
+/# Total: 30 hours
