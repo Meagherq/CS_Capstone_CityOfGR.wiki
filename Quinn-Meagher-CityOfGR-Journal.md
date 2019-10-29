@@ -1,45 +1,45 @@
-### 8/30/19 (0.25 hours)
+### 8/30/19 (0.25 Hours)
 Started my development journal.
 
-### 8/30/19 (1.5 hours)
+### 8/30/19 (1.5 Hours)
 Meeting with team to create new project and establish environments.
 
-### 9/4/19 (1.5 hours)
+### 9/4/19 (1.5 Hours)
 Meeting at City Hall with Client.
 
-### 9/10/19 (1 hour)
+### 9/10/19 (1 Hour)
 Added basic layout, header, and footer.
 Added additional packages for Nebular Components.
 
-### 9/11/19 (2 hours)
+### 9/11/19 (2 Hours)
 Added Leaflet map for Grand Rapids.
 Added card-style widgets for section displays.
 
-### 9/16/19 (.5 hours)
+### 9/16/19 (.5 Hours)
 Worked with CSS to make the page more palatable.
 
-9/16/19 (2 hrs)
+### 9/16/19 (2 Hours)
  Working on power point for feasibility
 
-9/17/19 (2 hrs)
+### 9/17/19 (2 Hours)
  Feasibility paper
 
-### 9/19/19 (2 hours)
+### 9/19/19 (2 Hours)
 Remade the project using different new project settings.
 Everything was ported over but the styling was reconfigured for SCSS.
 
-### 9/23/19 (2 hours)
+### 9/23/19 (2 Hours)
 Researched documentation on vendor parking APIs.
 Used postman to test endpoint authorization structure.
 
-### 9/30/19 (5 hours)
+### 9/30/19 (5 Hours)
 Defined common data models and finished Sprint 2.
 
-### 10/05/19 (1 hours)
+### 10/05/19 (1 Hours)
 Refines data model and included additional data for space availability.
 Studied Socrata data on individual coordinates for Grand Rapids parking spaces.
 
-### 10/09/19 (4 hours)
+### 10/09/19 (4 Hours)
 Completed backlog grooming for Sprint 2. 
 Added definition to some stories that were already in progress.
 Added new stories for Sprint 2.
