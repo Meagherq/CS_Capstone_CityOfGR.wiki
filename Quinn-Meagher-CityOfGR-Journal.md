@@ -48,6 +48,17 @@ Created test endpoint for Passport, VEOCI, Flowbird, and Socrata.
 ### 10/09/19 (1 Hour)
 Meeting at City Hall to better understand the data model.
 
-### 10/14/19 (2 hours)
+### 10/14/19 (2 Hours)
 Integrated OpenStreetMap to allow searching on our map.
-# Total: 27.75 hours
+
+### 10/20/19 (3 Hours)
+Worked on common model and explored new documentation from the city.
+
+### 10/25/19 (2 Hours)
+Remade portal using Material Design instead of Nebular
+
+### 10/26/19 (4 Hours)
+Styled portal using the City of Grand Rapids style guide.
+Significant polishing of the website. It looks quite good now I think!
+
+# Total: 36.75 hours
