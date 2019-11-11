@@ -61,4 +61,20 @@ Remade portal using Material Design instead of Nebular
 Styled portal using the City of Grand Rapids style guide.
 Significant polishing of the website. It looks quite good now I think!
 
-# Total: 36.75 hours
+### 10/31/19 (5 Hours)
+Mapbox integration and search functionality
+
+### 11/02/19 (2 Hours)
+Crafting endpoint to return usable data from the master parking list.
+
+### 11/05/19 (5 Hours)
+Learning Mapbox visualization via documentation.
+Master parking list visualization using GeoJSON spec.
+
+### 11/08/19 (1 Hour)
+Styled visualized spots to allow each individual spot to be seen with a border.
+
+### 11/10/19 (2 Hours)
+Making Sprint 4 Presentation
+
+# Total: 51.75 hours
