@@ -54,6 +54,9 @@ Integrated OpenStreetMap to allow searching on our map.
 ### 10/20/19 (3 Hours)
 Worked on common model and explored new documentation from the city.
 
+### 10/24/19 (2 Hours)
+Sprint 3 Report
+
 ### 10/25/19 (2 Hours)
 Remade portal using Material Design instead of Nebular
 
@@ -77,4 +80,4 @@ Styled visualized spots to allow each individual spot to be seen with a border.
 ### 11/10/19 (2 Hours)
 Making Sprint 4 Presentation
 
-# Total: 51.75 hours
+# Total: 53.75 hours
