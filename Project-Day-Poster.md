@@ -1,1 +1,1 @@
-![poster](https://github.com/Meagherq/CS_Capstone_CityOfGR/blob/master/InteractiveParkingLocatorFinalPoster.pdf)
+[poster](https://github.com/Meagherq/CS_Capstone_CityOfGR/blob/master/InteractiveParkingLocatorFinalPoster.pdf)
