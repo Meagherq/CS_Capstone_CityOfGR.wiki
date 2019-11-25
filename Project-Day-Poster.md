@@ -1,1 +1,1 @@
-[poster](https://github.com/Meagherq/CS_Capstone_CityOfGR/blob/master/InteractiveParkingLocatorFinalPoster.pdf)
+![poster](https://drive.google.com/file/d/1OUg-gRlb4C13gutP5m92trpt73DbJT3M)
