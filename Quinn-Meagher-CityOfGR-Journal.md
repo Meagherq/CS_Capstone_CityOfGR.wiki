@@ -93,6 +93,9 @@ Remade Xamarin Forms project to implement WebView
 ### 11/22/19 (3 Hours)
 Worked on Xamarin Forms/Mobile CSS with Gabe
 
+### 11/22/19 (2 Hours)
+Diagnose permissions and OpenGL rendering issues
+
 ### 11/23/19 (1 Hours)
 Making Sprint 5 Report
 
@@ -103,4 +106,4 @@ Making PCEC Poster
 Made endpoints to parse GR Event RSS Feed
 
 
-# Total: 75.75 hours
+# Total: 77.75 hours
