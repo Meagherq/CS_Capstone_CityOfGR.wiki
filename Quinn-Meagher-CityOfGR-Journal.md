@@ -80,4 +80,27 @@ Styled visualized spots to allow each individual spot to be seen with a border.
 ### 11/10/19 (2 Hours)
 Making Sprint 4 Presentation
 
-# Total: 53.75 hours
+### 11/18/19 (5 Hours)
+Wrote a large amount of code for enforcement times
+Wrote a large amount of code for comparing active sessions to master list.
+
+### 11/20/19 (3 Hours)
+Visualized Red, Green, and Grey lists for parking spaces.
+
+### 11/21/19 (4 Hours)
+Remade Xamarin Forms project to implement WebView
+
+### 11/22/19 (3 Hours)
+Worked on Xamarin Forms/Mobile CSS with Gabe
+
+### 11/23/19 (1 Hours)
+Making Sprint 5 Report
+
+### 11/27/19 (3 Hours)
+Making PCEC Poster
+
+### 11/28/19 (3 Hours)
+Made endpoints to parse GR Event RSS Feed
+
+
+# Total: 75.75 hours
