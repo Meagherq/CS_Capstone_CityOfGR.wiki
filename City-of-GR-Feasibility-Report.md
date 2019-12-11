@@ -25,7 +25,7 @@ For Source Code Management our group will be using Sourcetree. Sourcetree is a m
 We have access to a wealth of data from the vendor APIs which allows us the flexibility to utilize a microservices pattern. Due to this access a database does not appear to be needed at this time. If a location is selected some data might be pulled from individual servers for information such as available spots or enforcement times. We reserve the right to implement a database in the future if the project requirements necessitate its functionality. 
 
 **System Organization**
-
+![image](https://user-images.githubusercontent.com/33142528/70653861-45e09280-1c23-11ea-940d-3023336680de.png)
 In the above diagram we can see the source of our data lies in the vendor APIs we will be accessing. The backend component will handle the ingress of parking data and process everything into a neat package that our front-end can understand. Input from the front-end will be sent to the API and be used to make additional requests from the vendor APIs.
 
 **Protocols**
@@ -56,8 +56,9 @@ In order to meet the timeline and requirements we are employing a hybrid develop
 
 **User Interface**
 
+![image](https://user-images.githubusercontent.com/33142528/70653951-6b6d9c00-1c23-11ea-91de-c1c0d3dba933.png)
 
-
+![image](https://user-images.githubusercontent.com/33142528/70654026-8809d400-1c23-11ea-99f4-5bfe0b39c7f7.png)
 
 **Division of Labor**
 Roles for our team are Quinn Meagher is the team liaison he will be in charge of communication with our sponsor. He will also be handling most of the C# .NET Core development as our back-end developer. Atone Joryman will be in charge of our mobile development using Xamarin forms. Gabriel Fountain will do our front-end development using angular 8 and Nebular.
