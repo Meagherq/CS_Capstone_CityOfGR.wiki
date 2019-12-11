@@ -1,1 +1,1 @@
-![poster](https://imgur.com/a/6jiijlN)
+![InteractiveParkingLocatorFinalPoster-page-001](https://user-images.githubusercontent.com/33142528/70653062-c0a8ae00-1c21-11ea-9bd2-e6958bb671bd.jpg)
