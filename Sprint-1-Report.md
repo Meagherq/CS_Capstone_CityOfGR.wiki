@@ -15,7 +15,8 @@ We found the returned data was larger than anticipated which made it difficult t
 Our team still needs to break down the rest of our epics into smaller stories. Sprint 2 planning will occur tomorrow which will be the start of the Map Visualization epic. We expect this to be challenging but critical to the success of our application. 
 
 ### Update of burn down chart
-![burndown](https://i.imgur.com/vvnQS6j.png)        
+![image](https://user-images.githubusercontent.com/33142528/70653258-1da46400-1c22-11ea-8c20-ad9642b9aed4.png)
+   
 
 ### Conclusion
 Overall our team has a successful Sprint 1, much of the progress occurred after we caught up on Zenhub. Now that much of the foundation work is complete we are ready to hit the next sprint hard.
