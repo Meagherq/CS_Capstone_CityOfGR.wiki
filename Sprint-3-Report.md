@@ -16,7 +16,7 @@ For our next Sprint we hope to finish the basic wrapper for our SPA in both Andr
 
 
 ### Updated Burndown report
- 
+ ![image](https://user-images.githubusercontent.com/33142528/70653375-61976900-1c22-11ea-813c-35a8b7326c15.png)
 
 ### Conclusion
 Our team feels that we’ve really gotten the ball rolling at this point and are confident in the success of this project. Some concerns still linger around our data model but as that is our only major blocker at the moment we are giving it a high priority. The City of Grand Rapids has been incredibly helpful as we both work through any quirks with the dataset and is happy with our progress.
