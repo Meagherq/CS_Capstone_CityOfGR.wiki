@@ -49,6 +49,7 @@ Implement modal with information displayed on click for spaces and events
 Create zones for DASH lot integration
 
 ### Updated Burndown report
+![image](https://user-images.githubusercontent.com/33142528/70653646-e3879200-1c22-11ea-92af-91f3fc7b10bd.png)
 
 
 ### Conclusion
